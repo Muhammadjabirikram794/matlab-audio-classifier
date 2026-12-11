@@ -1,0 +1,4 @@
+classes,precision,recall
+music,0.95,0.844444444444444
+noise,0.86,0.955555555555556
+speech,1,1
